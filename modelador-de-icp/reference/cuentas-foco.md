@@ -4,6 +4,8 @@ Fuente: "Mapa mensual de cuentas foco" (hojas Clasificación Tiers, Foco Mensual
 - **Scoring:** "operación grande" de `scoring/reference/jerarquia-de-senales.md` = cuenta Tier 1 o Tier 2 de esta lista, o una aseguradora de tamaño equivalente.
 - **Búsqueda:** las empresas de la búsqueda diaria salen de aquí.
 
+> **Fuera de región (desde 03-12-2026):** las cuentas de **Portugal, Panamá y Guatemala** se conservan solo como referencia del mapa original. Sus países ya no están en el Suelo Duro (punto 4), así que no se buscan y sus leads se descartan por región.
+
 ## Tier 1
 | País | Cuenta | Ramo | Core |
 |---|---|---|---|
@@ -17,9 +19,9 @@ Fuente: "Mapa mensual de cuentas foco" (hojas Clasificación Tiers, Foco Mensual
 | Chile | HDI Seguros | Autos y Daños | COBOL / Legacy |
 | Chile | Bci Seguros | Multirramo | AS/400 |
 | Chile | MetLife Chile | Vida y Salud | Oracle / In-house |
-| Guatemala | Seguros G&T | Multirramo | AcselX / Legacy |
+| Guatemala *(fuera de región)* | Seguros G&T | Multirramo | AcselX / Legacy |
 | Rep. Dominicana | Seguros Universal | Salud y Daños | AcselX |
-| Panamá | ASSA Compañía de Seguros | Multirramo | Legacy |
+| Panamá *(fuera de región)* | ASSA Compañía de Seguros | Multirramo | Legacy |
 
 ## Tier 2
 | País | Cuenta | Ramo | Core |
@@ -30,7 +32,7 @@ Fuente: "Mapa mensual de cuentas foco" (hojas Clasificación Tiers, Foco Mensual
 | España | PSN | Vida y Previsión | AS/400 |
 | España | ARAG | Protección Jurídica | In-house / Legacy |
 | España | Mutua de Propietarios | Edificios y Hogar | In-house |
-| Portugal | Fidelidade | Multirramo | AS/400 / Oracle |
+| Portugal *(fuera de región)* | Fidelidade | Multirramo | AS/400 / Oracle |
 | México | Seguros Monterrey New York Life | Vida y GMM | In-house |
 | México | AXA Seguros México | Daños y Autos | Guidewire |
 | México | Mapfre México | Multirramo | Tronador |
@@ -38,8 +40,8 @@ Fuente: "Mapa mensual de cuentas foco" (hojas Clasificación Tiers, Foco Mensual
 | Chile | Consorcio Nacional | Vida y Previsión | AS/400 |
 | Chile | FID Seguros | Generales | SISnet 360 |
 | Chile | BancoEstado Corredores | Bancaseguros | Legacy Mainframe |
-| Panamá | Compañía Internacional de Seguros | Multirramo | AS/400 |
-| Panamá | Banco General Seguros | Bancaseguros | In-house |
+| Panamá *(fuera de región)* | Compañía Internacional de Seguros | Multirramo | AS/400 |
+| Panamá *(fuera de región)* | Banco General Seguros | Bancaseguros | In-house |
 | Colombia | Seguros SURA | Generales y Vida | Guidewire |
 | Rep. Dominicana | MAPFRE BHD | Multirramo | Tronador |
 
@@ -48,6 +50,8 @@ Fuente: "Mapa mensual de cuentas foco" (hojas Clasificación Tiers, Foco Mensual
 - **México:** ANA Seguros, BUPA México, MetLife México, HSBC Seguros, Chubb México, Zurich México, Allianz México, BBVA Seguros México, Seguros Atlas, Seguros Azteca, Seguros Afirme, Prudential México, Seguros Sura México y el resto del pipeline mexicano.
 - **Chile:** Reale Chile, BICE Vida, Corredora La Cámara.
 - **Argentina:** La Holando Seguros, Seguros Rivadavia, BBVA Seguros Argentina, MAPFRE Argentina, Crédito y Caución, Assekuransa.
+- **Uruguay** *(añadido 03-12-2026 para la búsqueda; no viene del mapa de cuentas)*: Banco de Seguros del Estado, SURA Uruguay, MAPFRE Uruguay, Sancor Seguros Uruguay, Porto Seguro Uruguay.
 - **Colombia:** Seguros Bolívar, AXA Colpatria, Seguros del Estado, Allianz Colombia, MAPFRE Colombia, La Previsora, Seguros Solidaria.
 - **Venezuela:** Seguros Caracas, Mercantil Seguros, Banesco Seguros, La Venezolana de Seguros, Seguros Pirámide, Hispana de Seguros, MAPFRE Venezuela.
-- **Centroamérica y Caribe:** Seguros El Roble, Seguros Universales, Aseguradora Rural, SISA, Pan-American Life, Banesco Seguros Panamá, Mercantil Seguros Panamá, General de Seguros Panamá, MAPFRE Panamá, Humano Seguros, Seguros Crecer, Instituto Nacional de Seguros (CR), Seguros Lafise, Oceánica de Seguros.
+- **Costa Rica y Rep. Dominicana:** Humano Seguros, Seguros Crecer, Instituto Nacional de Seguros (CR), Seguros Lafise, Oceánica de Seguros, MAPFRE Costa Rica.
+- **Fuera de región (solo referencia):** Seguros El Roble, Seguros Universales, Aseguradora Rural, SISA, Pan-American Life, Banesco Seguros Panamá, Mercantil Seguros Panamá, General de Seguros Panamá, MAPFRE Panamá.
