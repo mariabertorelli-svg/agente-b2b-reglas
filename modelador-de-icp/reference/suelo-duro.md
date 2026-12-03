@@ -25,13 +25,13 @@ Solo cuentan:
 Descartar perfiles de TI de banca (fuera de su aseguradora), retail u otros sectores.
 
 ## 4. Filtro de región
-Solo cuentan perfiles cuya operación esté en:
-- **Iberia:** España y Portugal.
+Solo cuentan perfiles cuya operación esté en uno de estos países:
+- **Iberia:** España.
 - **México.**
-- **Centroamérica y Caribe:** Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panamá y República Dominicana.
+- **Centroamérica y Caribe:** Costa Rica y República Dominicana.
 - **Región Andina:** Colombia y Venezuela.
-- **Cono Sur:** Chile y Argentina.
-Descartar leads de otras geografías (ej. Brasil, USA, Perú, Ecuador), aunque trabajen para una aseguradora de la lista (ej. MAPFRE USA).
+- **Cono Sur:** Chile, Argentina y Uruguay.
+Descartar leads de cualquier otra geografía (ej. Portugal, Panamá, Guatemala, El Salvador, Honduras, Nicaragua, Brasil, USA, Perú, Ecuador), aunque trabajen para una aseguradora de la lista o para una cuenta de `cuentas-foco.md` (ej. MAPFRE USA, ASSA Panamá, Fidelidade).
 
 ## 5. Personas que ya conocemos
 Descartar a cualquiera que aparezca en `modelador-de-icp/reference/exclusiones.csv` (clientes actuales, pipeline, cuentas foco en curso, base de España y equipo de Blackfin). Se comprueba por el identificador del perfil de LinkedIn (lo que va tras `/in/`) y, si no hay URL, por nombre y apellido + empresa. Motivo: `DESCARTADO/A sin nivel: ya en seguimiento (<motivo de la lista>)`.
